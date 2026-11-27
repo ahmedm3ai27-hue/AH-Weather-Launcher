@@ -1,0 +1,2 @@
+plugins { id "com.android.application" }
+android { namespace "com.ah27.weatherlauncher"; compileSdk 35; defaultConfig { applicationId "com.ah27.weatherlauncher"; minSdk 23; targetSdk 35; versionCode 1; versionName "0.1" } }
